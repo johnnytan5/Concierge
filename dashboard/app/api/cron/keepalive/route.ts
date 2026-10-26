@@ -39,6 +39,7 @@ export async function GET(request: Request) {
   }));
   const summary = Object.fromEntries(results);
   const ok = results.every(([, r]) => !('error' in r));
-  if (!ok) console.error('[cron/keepalive]', summary);
+  // one line per run, success too, so the cron log shows it ran
+  (ok ? console.log : console.error)('[cron/keepalive]', ok ? 'ok' : 'FAILED', JSON.stringify(summary));
   return Response.json({ ok, ...summary }, { status: ok ? 200 : 500 });
 }
