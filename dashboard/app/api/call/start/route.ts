@@ -52,6 +52,9 @@ export async function POST(request: Request) {
     return Response.json({ session_id: sessionId, agent_id: agentId, token, ws_url: WS_URL, menu, seconds: CALL_SECONDS });
   } catch (e) {
     console.error('[call/start]', e);
-    return Response.json({ error: 'Could not start the call. Please try again.' }, { status: 502 });
+    // `stage` is our own message (step + status, or "server is missing X"),
+    // never a secret, so a failing deployment can be diagnosed from outside.
+    return Response.json({ error: 'Could not start the call. Please try again.',
+      stage: e instanceof Error ? e.message.slice(0, 160) : 'unknown' }, { status: 502 });
   }
 }
