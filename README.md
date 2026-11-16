@@ -5,7 +5,14 @@
 <p align="center"><b>A voice agent that acts in the physical world.</b><br>
 Phone the hotel front desk, ask for towels, and watch a simulated delivery robot bring them to your room.</p>
 
-<p align="center">Built for the <b>AssemblyAI Voice Agent Hackathon</b> on <a href="https://lablab.ai">lablab.ai</a> (September 2026).</p>
+<h3 align="center">🏆 1st Place — Best Solution<br>AssemblyAI Voice Agent Hackathon, <a href="https://lablab.ai">lablab.ai</a> (September 2026)</h3>
+
+<p align="center">
+  <a href="https://lablab.build/submissions/wcx19qwui3w7l6bngbex3ipb">Submission</a> ·
+  <a href="https://concierge-rouge.vercel.app/demo">Live demo</a> ·
+  <a href="https://storage.googleapis.com/lablab-video-submissions/submissions/xsrdpomx2mm6x6dj5cx3qnhe/wcx19qwui3w7l6bngbex3ipb/video/video_zaf1ezwyvjhsmancf6w00mpr.mp4">Demo video</a> ·
+  <a href="https://storage.googleapis.com/lablab-static-eu/submissions/xsrdpomx2mm6x6dj5cx3qnhe/wcx19qwui3w7l6bngbex3ipb/presentation/presentation_eh9x64resf8aid3nbkmiilr5.pdf">Slides</a>
+</p>
 
 ---
 
